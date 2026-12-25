@@ -1,0 +1,15 @@
+{
+  "name": "lockleaf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lockleaf personal password manager for web",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build:server": "npm --prefix server run build",
+    "build:web": "npm --prefix web run build",
+    "build": "npm --prefix web install && npm --prefix web run build && npm --prefix server install && npm --prefix server run build",
+    "start": "node server/dist/index.js",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix web run typecheck"
+  }
+}
